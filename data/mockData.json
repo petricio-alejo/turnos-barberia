@@ -1,0 +1,74 @@
+{
+  "clientes": [
+    {
+      "id": "1",
+      "nombre": "Juan Pérez",
+      "telefono": "1123456789"
+    },
+    {
+      "id": "2",
+      "nombre": "Martín Gómez",
+      "telefono": "1198765432"
+    },
+    {
+      "id": "0f61b6ec-b6a6-4822-9027-a5737bc14c41",
+      "nombre": "Adriel",
+      "telefono": "2223456544"
+    }
+  ],
+  "barberos": [
+    {
+      "id": "1",
+      "nombre": "Ale",
+      "especialidad": "Corte clásico a tijera"
+    },
+    {
+      "id": "58a620ed-a5e8-4471-bb79-4d0ce0b83bb1",
+      "nombre": "Joaco",
+      "especialidad": "Fade"
+    }
+  ],
+  "servicios": [
+    {
+      "id": "1",
+      "nombre": "Corte Clásico",
+      "precio": 6000
+    },
+    {
+      "id": "2",
+      "nombre": "Corte + Barba",
+      "precio": 8500
+    },
+    {
+      "id": "ac6bfa5c-f41a-43a9-87a2-182ecf49d89f",
+      "nombre": "Tintura",
+      "precio": 20000
+    }
+  ],
+  "turnos": [
+    {
+      "id": "1",
+      "clienteId": "1",
+      "barberoId": "2",
+      "servicioId": "2",
+      "fechaHora": "2026-06-03T15:00:00Z",
+      "estado": "pendiente"
+    },
+    {
+      "id": "2",
+      "clienteId": "2",
+      "barberoId": "1",
+      "servicioId": "1",
+      "fechaHora": "2026-06-03T16:00:00Z",
+      "estado": "confirmado"
+    },
+    {
+      "id": "3",
+      "clienteId": "1",
+      "barberoId": "2",
+      "servicioId": "1",
+      "fechaHora": "2026-06-01T10:00:00Z",
+      "estado": "completado"
+    }
+  ]
+}
